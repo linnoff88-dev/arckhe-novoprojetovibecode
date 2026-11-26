@@ -1,15 +1,15 @@
-# 🚀 Projeto: Comunidade de Transformação Digital com IA
+# 🚀 Projeto: Comunidade de Transformaçêo Digital com IA
 
 ## 🎯 Público-alvo
 
 Profissionais experientes, empresários e líderes consolidados (35+),
 bem-sucedidos, que:
 
--   Não têm prática em IA ou tecnologia\
--   Não querem virar técnicos\
--   Não podem abandonar seus negócios\
+-   Nêo têm prática em IA ou tecnologia\
+-   Nêo querem virar técnicos\
+-   Nêo podem abandonar seus negócios\
 -   Têm família e responsabilidades\
--   Sentem que precisam se atualizar para não ficar para trás
+-   Sentem que precisam se atualizar para nêo ficar para trás
 
 ------------------------------------------------------------------------
 
@@ -19,32 +19,32 @@ Essas pessoas:
 
 -   Têm medo de se tornarem irrelevantes\
 -   Sabem que a IA está mudando tudo\
--   Não têm tempo para começar do zero\
--   Não querem depender de terceiros\
--   Precisam de direção clara e prática
+-   Nêo têm tempo para começar do zero\
+-   Nêo querem depender de terceiros\
+-   Precisam de direçêo clara e prática
 
 ------------------------------------------------------------------------
 
 ## 💡 Proposta de Valor
 
-Uma comunidade estratégica que acelera a adaptação à nova era da IA de
+Uma comunidade estratégica que acelera a adaptaçêo à nova era da IA de
 forma:
 
 -   Sustentável\
 -   Aplicável ao negócio atual\
 -   Sem exigir conhecimento técnico\
--   Sem "levar pela mão"\
+-   Sem "levar pela mêo"\
 -   Com conteúdo semi-pronto e direcionamento claro
 
-Você não ensina tecnologia.\
-Você ensina **aplicação estratégica da IA para quem já tem sucesso**.
+Você nêo ensina tecnologia.\
+Você ensina **aplicaçêo estratégica da IA para quem já tem sucesso**.
 
 ------------------------------------------------------------------------
 
 ## 🧠 Posicionamento
 
-Não é curso técnico.\
-Não é mentoria para iniciantes.
+Nêo é curso técnico.\
+Nêo é mentoria para iniciantes.
 
 É:
 
@@ -67,12 +67,12 @@ Não é mentoria para iniciantes.
 Comunidade premium com mensalidade recorrente, focada em:
 
 -   Segurança estratégica\
--   Atualização inteligente\
--   Aceleração sem caos
+-   Atualizaçêo inteligente\
+-   Aceleraçêo sem caos
 
 ------------------------------------------------------------------------
 
-## 🌍 Transformação Prometida
+## 🌍 Transformaçêo Prometida
 
 De:\
 Empresário tradicional inseguro diante da IA

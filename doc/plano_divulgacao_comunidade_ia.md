@@ -1,4 +1,4 @@
-# Plano de Divulgação -- Comunidade de Transformação Digital com IA
+# Plano de Divulgaçêo -- Comunidade de Transformaçêo Digital com IA
 
 ## 🎯 Objetivo
 
@@ -9,37 +9,37 @@ Foco em posicionamento premium, autoridade e público experiente.
 
 ------------------------------------------------------------------------
 
-# 📐 Visão Geral da Estratégia
+# 📐 Visêo Geral da Estratégia
 
 A estratégia é baseada em 4 pilares:
 
 1.  Posicionamento e Mensagem
-2.  Aquisição de Tráfego Qualificado
-3.  Conversão no Site
-4.  Nutrição e Fechamento
+2.  Aquisiçêo de Tráfego Qualificado
+3.  Conversêo no Site
+4.  Nutriçêo e Fechamento
 
 ------------------------------------------------------------------------
 
 # 1️⃣ Posicionamento
 
-Você não está vendendo curso de IA.
+Você nêo está vendendo curso de IA.
 
 Você está vendendo:
 
 -   Segurança estratégica\
--   Atualização inteligente\
--   Pertencer ao grupo que não ficará para trás
+-   Atualizaçêo inteligente\
+-   Pertencer ao grupo que nêo ficará para trás
 
 Mensagem central:
 
-> A IA não vai substituir você.\
+> A IA nêo vai substituir você.\
 > Mas quem souber usá-la vai.
 
 Tom: Maduro, estratégico e sem euforia.
 
 ------------------------------------------------------------------------
 
-# 2️⃣ Aquisição de Tráfego
+# 2️⃣ Aquisiçêo de Tráfego
 
 ## 🔵 Canal 1 -- LinkedIn (Principal)
 
@@ -47,14 +47,14 @@ Objetivo: Construir autoridade e atrair empresários.
 
 ### Estratégia de Conteúdo (3x por semana)
 
-**Tipo 1 -- Provocação Estratégica** - A maioria dos empresários ainda
+**Tipo 1 -- Provocaçêo Estratégica** - A maioria dos empresários ainda
 trata IA como curiosidade. - 2026 vai separar empresas adaptadas das
 irrelevantes.
 
-**Tipo 2 -- Educação Estratégica** - 3 formas práticas de aplicar IA sem
+**Tipo 2 -- Educaçêo Estratégica** - 3 formas práticas de aplicar IA sem
 equipe técnica. - Como usar IA para aumentar margem sem mudar estrutura.
 
-**Tipo 3 -- Visão de Futuro** - Tendências de mercado - Casos reais -
+**Tipo 3 -- Visêo de Futuro** - Tendências de mercado - Casos reais -
 Mudanças estruturais
 
 CTA leve: "Estou estruturando uma comunidade para líderes que querem se
@@ -75,9 +75,9 @@ competitiva sem virar técnicos."
 ### Estrutura da Aula
 
 1.  Cenário atual\
-2.  Risco de não agir\
+2.  Risco de nêo agir\
 3.  Oportunidade real\
-4.  Modelo estratégico de adaptação\
+4.  Modelo estratégico de adaptaçêo\
 5.  Convite para comunidade
 
 ------------------------------------------------------------------------
@@ -86,7 +86,7 @@ competitiva sem virar técnicos."
 
 Somente após validar orgânico.
 
-Plataformas: - LinkedIn Ads (segmentação por cargo) - Instagram Ads
+Plataformas: - LinkedIn Ads (segmentaçêo por cargo) - Instagram Ads
 (empresários e líderes)
 
 Direcionar para: - Aula gratuita ou - Artigo estratégico
@@ -100,28 +100,28 @@ Evitar vender direto no início.
 O site deve conter:
 
 1.  Promessa clara\
-2.  Explicação estratégica\
-3.  Perfil de quem é / quem não é\
+2.  Explicaçêo estratégica\
+3.  Perfil de quem é / quem nêo é\
 4.  Benefícios aplicáveis\
 5.  Prova social\
-6.  Convite para aula ou inscrição direta
+6.  Convite para aula ou inscriçêo direta
 
-Recomendação: Página principal focada em visão + botão principal para
+Recomendaçêo: Página principal focada em visêo + botêo principal para
 aula estratégica.
 
 ------------------------------------------------------------------------
 
-# 4️⃣ Nutrição e Fechamento
+# 4️⃣ Nutriçêo e Fechamento
 
 Sequência de 5 emails:
 
 1.  Realidade do mercado\
-2.  Erros comuns na adoção de IA\
+2.  Erros comuns na adoçêo de IA\
 3.  Caso prático\
 4.  Modelo estratégico\
 5.  Convite para comunidade
 
-Tom estratégico, sem pressão exagerada.
+Tom estratégico, sem pressêo exagerada.
 
 ------------------------------------------------------------------------
 
@@ -145,7 +145,7 @@ Exemplo:
 
 -   2.000 seguidores qualificados\
 -   150 inscritos na aula\
--   10% de conversão
+-   10% de conversêo
 
 Resultado: 15 membros fundadores.
 
