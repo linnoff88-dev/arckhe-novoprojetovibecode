@@ -28,7 +28,7 @@ SUPABASE_ANON_KEY=SUA_ANON_KEY
 powershell -ExecutionPolicy Bypass -File .\scripts\generate-lead-capture-config.ps1
 ```
 
-3. O arquivo `lead-capture-config.js` sera criado automaticamente e lido por `index.html` e `pagina-vendas-ARCKHÉ.html`.
+3. O arquivo `lead-capture-config.js` sera criado automaticamente e lido por `index.html` e `pagina-vendas-inema.html`.
 
 Onde pegar os valores:
 - `supabaseUrl`: `Project Settings > API > Project URL`
