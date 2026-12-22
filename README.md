@@ -1,24 +1,25 @@
-[![arckhe-novoprojetovibecode — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-novoprojetovibecode/)
-
 # arckhe-novoprojetovibecode — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-novoprojetovibecode](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-novoprojetovibecode/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-novoprojetovibecode/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-novoprojetovibecode/](https://linnoff88-dev.github.io/arckhe-novoprojetovibecode/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `database/` | Conteúdo publicado |
-| `doc/` | Conteúdo publicado |
-| `scripts/` | Conteúdo publicado |
+- `database`
+- `doc`
+- `index.html`
+- `pagina-vendas-inema.html`
+- `scripts`
 
-## Navegação
+## Na mesma família (N10)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-novoprojetovibecode/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-novoprojetovibecode)
+Outros projetos do núcleo **N10** — Negócios / Marketing / Consultoria com IA:
+
+- [club-portal](https://linnoff88-dev.github.io/arckhe-club-portal/guia/)
+- [crie-seu-metodo](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/guia/)
+- [confere-credito](https://linnoff88-dev.github.io/arckhe-confere-credito/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-novoprojetovibecode](https://github.com/linnoff88-dev/arckhe-novoprojetovibecode)
+ARCKHÉ AI · [arckhe-novoprojetovibecode](https://github.com/linnoff88-dev/arckhe-novoprojetovibecode)
