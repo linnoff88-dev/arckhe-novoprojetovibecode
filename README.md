@@ -9,7 +9,6 @@
 - `database`
 - `doc`
 - `index.html`
-- `pagina-vendas-inema.html`
 - `scripts`
 
 ## Na mesma família (N10)
@@ -17,8 +16,8 @@
 Outros projetos do núcleo **N10** — Negócios / Marketing / Consultoria com IA:
 
 - [club-portal](https://linnoff88-dev.github.io/arckhe-club-portal/guia/)
-- [crie-seu-metodo](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/guia/)
-- [confere-credito](https://linnoff88-dev.github.io/arckhe-confere-credito/guia/)
+- [cultura-inovacao](https://linnoff88-dev.github.io/arckhe-cultura-inovacao/)
+- [tktk-sync](https://linnoff88-dev.github.io/arckhe-tktk-sync/)
 
 ---
 
